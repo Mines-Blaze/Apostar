@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro - Mine Fortune Bandit</title>
+<style>
+body { font-family: Arial; background:#1e1e2f; color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; }
+form { background:#27293d; padding:20px; border-radius:10px; display:flex; flex-direction:column; width:300px; }
+input { margin-bottom:10px; padding:10px; border-radius:5px; border:none; }
+button { padding:10px; border:none; border-radius:5px; background:#4CAF50; color:#fff; cursor:pointer; }
+button:hover { background:#45a049; }
+a { text-decoration:none; color:#4CAF50; }
+</style>
+</head>
+<body>
+<h1>Cadastro</h1>
+<form action="/cadastro" method="POST">
+    <input type="text" name="nome" placeholder="Nome" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="senha" placeholder="Senha" required>
+    <input type="number" name="idade" placeholder="Idade" required min="18">
+    <input type="text" name="documento" placeholder="Documento (RG/CPF)" required>
+    <button type="submit">Cadastrar</button>
+</form>
+<p>Já tem conta? <a href="/">Login</a></p>
+</body>
+</html>
